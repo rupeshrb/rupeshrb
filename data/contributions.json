@@ -1,17 +1,17 @@
 {
   "username": "rupeshrb",
-  "generated_at": "2026-11-30T19:17:55Z",
+  "generated_at": "2026-12-02T02:38:10Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 222,
-  "active_days": 111,
+  "total_contributions": 223,
+  "active_days": 112,
   "avg_per_active_day": 2.0,
   "current_streak": {
-    "length": 11,
-    "start": "2026-11-19",
-    "end": "2026-11-29"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 95,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 16
+      "total": 17
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1539,6 +1543,14 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0
     }
   ]
